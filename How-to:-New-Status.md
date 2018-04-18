@@ -5,9 +5,9 @@
 3. In while loop (currently line 206) add a check for specific key press using the ch variable
 4. Create status using format:
 <pre>
-if ch == ord(**KEY**):
-                reqtype = **STATUS NAME**
+if ch == ord(<b>KEY</b>):
+                reqtype = <b>STATUS NAME</>
                 success = ssl_request(reqtype)
                 if success:
-                    ncurses_write(win, **BANNER NAME**)
+                    ncurses_write(win, <b>BANNER NAME</b>)
 </pre>
