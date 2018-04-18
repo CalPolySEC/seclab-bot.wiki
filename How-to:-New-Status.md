@@ -1,5 +1,6 @@
 # How to add a new status to the seclab bot
 ## test
+### test
 
 1. In sec-lab-bot-py add BANNER_<b>NEW STATUS</b> with other banners
 2. Use same formatting of FIGLET.renderText to add what the status will display on the bot
