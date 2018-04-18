@@ -11,6 +11,6 @@ if ch == ord(<b>KEY</b>):
                 if success:
                     ncurses_write(win, <b>BANNER NAME</b>)
 </pre>
-5. Add FLAG_<b><i>STATUS</i></b>_REQ = 0x<b>BYTE</b>
+5. Add FLAG_<b>NEW STATUS</b>_REQ = 0x<b>BYTE</b>
 6. In the ssl_request function add your new reqtype to the list of status
 7. In make_request function add elif for your reqtype
