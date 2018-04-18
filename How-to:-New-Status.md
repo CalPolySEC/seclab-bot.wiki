@@ -4,9 +4,10 @@
 2. Use same formatting of FIGLET.renderText to add what the status will display on the bot
 3. In while loop (currently line 206) add a check for specific key press using the ch variable
 4. Create status using format:
-```python
-if ch == ord('c') and state == STATE_OPEN: # coffee mode
-                reqtype = "coffee"
+<pre>
+if ch == ord(**KEY**):
+                reqtype = **STATUS NAME**
                 success = ssl_request(reqtype)
                 if success:
-                    ncurses_write(win, BANNER_COFFEE)```
+                    ncurses_write(win, **BANNER NAME**)
+</pre>
