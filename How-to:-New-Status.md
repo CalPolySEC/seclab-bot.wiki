@@ -6,7 +6,7 @@
 4. Create status using format:
 <pre>
 if ch == ord(<b>KEY</b>):
-                reqtype = <b>STATUS NAME</>
+                reqtype = <b>STATUS NAME</b>
                 success = ssl_request(reqtype)
                 if success:
                     ncurses_write(win, <b>BANNER NAME</b>)
