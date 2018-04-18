@@ -1,3 +1,3 @@
 Welcome to the seclab-bot wiki!
 
-<b>sec-lab-bot</b>
+<b>seclab-bot for WhiteHat Cal Poly</b>
